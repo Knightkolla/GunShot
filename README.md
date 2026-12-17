@@ -1,4 +1,4 @@
-# FSD Lab (BCSL504): Programs 6 to 9
+# GUNSHOT
 
 The code is the same as in the lab manual. Each program has its own folder.
 
